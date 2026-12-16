@@ -18,7 +18,8 @@ class TransactionAdmin(admin.ModelAdmin):
     search_fields = ('user__username', 'to_user__username', 'product__name')
 
 @admin.register(MagicId)
-
+class ProductAdmin(admin.ModelAdmin):
+    list_display = ('id12', 'target')
 @admin.register(AppSettings)
 class AppSettingsAdmin(admin.ModelAdmin):
     list_display = ('show_manage_menu', 'show_balance_in_user_list', 'pin_enabled', 'pin_enforced', 'pin_only_manual')  
