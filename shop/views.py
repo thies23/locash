@@ -49,6 +49,7 @@ def index(request):
 def user_detail(request, id12=None, username=None):
     if username:
         user = get_object_or_404(User, username=username)
+        id12 = user.id12
         manual = True
     else:
         user = get_object_or_404(User, id12=id12)
